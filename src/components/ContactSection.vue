@@ -5,7 +5,7 @@
       <div class="contact-layout">
         <div class="contact-message">
           <p class="contact-lede">Interested in full-stack opportunities with collaborative, international teams.</p>
-          <p class="contact-sub">Based in Hanoi, Vietnam (UTC+7).</p>
+          <p class="contact-sub">Based in Hanoi.</p>
         </div>
         <address class="contact-links" aria-label="Contact links">
           <a href="mailto:lehoangtptn@gmail.com">lehoangtptn@gmail.com</a>

@@ -6,7 +6,7 @@ const resumeUrl = `${import.meta.env.BASE_URL}Le-Duoc-Hoang-TopCV.vn-101226.1400
   <section class="hero" aria-label="Introduction">
     <div class="wrap hero-wrap">
       <div class="hero-copy">
-        <span class="eyebrow">Full-stack Developer · Vietnam (UTC+7)</span>
+        <span class="eyebrow">Full-stack Developer</span>
         <h1>Full-stack developer,<br>building web applications<br>with a front-end focus.</h1>
         <div class="hero-bottom">
           <p class="hero-sub">I’m a developer at Arrow Technologies Vietnam, building web interfaces for production projects. I work with Vue, JavaScript, and TypeScript, and continue to grow across the full stack.</p>
