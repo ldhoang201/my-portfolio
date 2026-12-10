@@ -1,5 +1,5 @@
 <script setup>
-const resumeUrl = `${import.meta.env.BASE_URL}Le-Duoc-Hoang-TopCV.vn-101226.140033.pdf`
+const resumeUrl = `${import.meta.env.BASE_URL}Le-Duoc-Hoang-Resume.pdf`
 </script>
 
 <template>
