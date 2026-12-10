@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" fill="none">
+  <rect width="1000" height="620" fill="#f5f3ee"/>
+  <text x="72" y="82" fill="#5e5b55" font-family="Georgia,serif" font-size="24" letter-spacing="5">PROJECT PREVIEW</text>
+  <path d="M72 108h856" stroke="#b8b3aa" stroke-width="2"/>
+  <rect x="72" y="150" width="856" height="390" fill="#fbfaf7" stroke="#d6d1c8"/>
+  <text x="112" y="204" fill="#77736c" font-family="Georgia,serif" font-size="15" letter-spacing="3">OVERVIEW</text>
+  <path d="M112 220h776" stroke="#e0ddd6"/>
+  <rect x="112" y="254" width="224" height="112" fill="#e9e6df"/>
+  <rect x="358" y="254" width="224" height="112" fill="#e9e6df"/>
+  <rect x="604" y="254" width="244" height="112" fill="#e9e6df"/>
+  <path d="M132 286h116M132 308h164M132 330h132M378 286h128M378 308h164M378 330h146M624 286h138M624 308h180M624 330h150" stroke="#b4afa6" stroke-width="5" stroke-linecap="round"/>
+  <rect x="112" y="398" width="736" height="1" fill="#e0ddd6"/>
+  <path d="M112 432h470M112 458h620M112 484h552" stroke="#d0ccc4" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="846" cy="500" r="24" fill="#2b2926"/>
+  <path d="m839 500 5 5 10-11" stroke="#f5f3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
