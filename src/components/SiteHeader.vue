@@ -1,3 +1,7 @@
+<script setup>
+const resumeUrl = `${import.meta.env.BASE_URL}Le-Duoc-Hoang-TopCV.vn-101226.140033.pdf`
+</script>
+
 <template>
   <header id="nav">
     <div class="nav-in">
@@ -9,7 +13,7 @@
         <a href="#contact" data-sec="contact">Contact</a>
       </nav>
       <div class="nav-right">
-        <a class="btn btn-sm btn-solid" href="/Le-Duoc-Hoang-TopCV.vn-101226.140033.pdf" target="_blank" rel="noopener">Resume</a>
+        <a class="btn btn-sm btn-solid" :href="resumeUrl" target="_blank" rel="noopener">Resume</a>
         <button id="menuBtn" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span></button>
       </div>
     </div>

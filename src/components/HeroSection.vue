@@ -1,3 +1,7 @@
+<script setup>
+const resumeUrl = `${import.meta.env.BASE_URL}Le-Duoc-Hoang-TopCV.vn-101226.140033.pdf`
+</script>
+
 <template>
   <section class="hero" aria-label="Introduction">
     <div class="wrap hero-wrap">
@@ -9,7 +13,7 @@
           <nav class="hero-actions" aria-label="Contact and resume links">
             <a href="https://github.com/ldhoang201" target="_blank" rel="noopener">GitHub</a>
             <a href="mailto:lehoangtptn@gmail.com">Email</a>
-            <a href="/Le-Duoc-Hoang-TopCV.vn-101226.140033.pdf" target="_blank" rel="noopener">Resume</a>
+            <a :href="resumeUrl" target="_blank" rel="noopener">Resume</a>
           </nav>
         </div>
       </div>
